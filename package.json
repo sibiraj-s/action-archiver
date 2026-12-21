@@ -28,19 +28,19 @@
     "is-glob": "^4.0.3"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.3",
+    "@commitlint/cli": "^21.3.0",
     "@types/archiver": "^8.0.0",
     "@types/is-glob": "^4.0.4",
-    "@types/node": "^24.19.1",
-    "@vercel/ncc": "^0.45.0",
+    "@types/node": "^24.19.5",
+    "@vercel/ncc": "^0.45.1",
     "commitlint-config-non-conventional": "^1.0.1",
     "husky": "^9.1.7",
     "is-ci": "^4.1.0",
     "jszip": "^3.10.2",
-    "lint-staged": "^17.6.0",
-    "oxfmt": "^0.71.0",
-    "oxlint": "^1.86.0",
-    "typescript": "^7.0.2",
-    "vitest": "^5.0.3"
+    "lint-staged": "^17.7.1",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }

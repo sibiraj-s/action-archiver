@@ -1,6 +1,6 @@
 '*{.js,.ts}':
-  - oxlint --fix
-  - oxfmt --write
+  - oxlint --fix --no-error-on-unmatched-pattern
+  - oxfmt --write --no-error-on-unmatched-pattern
 
 '*.{json,md,yml,yaml,yml}':
   - oxfmt --write
