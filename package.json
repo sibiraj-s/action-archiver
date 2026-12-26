@@ -1,6 +1,6 @@
 {
   "name": "action-archiver",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "private": "true",
   "description": "Github action to generate tar/zip archives",
   "keywords": [

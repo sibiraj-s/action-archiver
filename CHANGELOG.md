@@ -14,6 +14,12 @@ All notable changes to this project will be documented in this file.
 > - Internal
 > - Unreleased
 
+## v1.3.1 (2026-12-26)
+
+#### Dependency Updates
+
+- Update bundled dependencies: undici v6.29.2, tar-stream v3.3.0, readable-stream v4.8.0, readdir-glob v3.0.1 ([f3dec0e](https://github.com/sibiraj-s/action-archiver/commit/f3dec0e), [01cdb16](https://github.com/sibiraj-s/action-archiver/commit/01cdb16))
+
 ## v1.3.0 (2026-10-02)
 
 #### Enhancements
